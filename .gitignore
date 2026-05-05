@@ -1,0 +1,15 @@
+*.o
+*.a
+*.so
+*.pdf
+*.log
+*.core
+*~
+*.swp
+.DS_Store
+
+build/
+*/exe
+*/a.out
+*/test
+*/build/
